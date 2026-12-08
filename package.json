@@ -1,0 +1,5 @@
+{
+  "name": "indexnow-sitemap-ping",
+  "private": true,
+  "scripts": { "test": "node test/run.js" }
+}
